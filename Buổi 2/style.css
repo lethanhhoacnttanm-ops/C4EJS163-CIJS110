@@ -16,7 +16,7 @@ button{
 
 header{
     background-color: rgb(250, 82, 48);
-    height:  117px;
+    height:  auto;
     width: 100% ;
     padding: 6px 4px;
 }
@@ -81,8 +81,8 @@ i {
 .nav-container_second{
     display: flex;
     justify-content: space-around;
-    height: auto;
     align-items: center;
+    margin: 0 auto;
     
 }
 
@@ -92,15 +92,23 @@ i {
     height: 50px;
 }
 
-.main-find {
-    width: 1000px;
+.main-find__search{
+    width: auto;
     height: auto;
 }
 
+.main-find{
+    display: block;
+    width: auto;
+    height: auto;
+}
+
+
+
 .find-product{
-    width: 1000px;
-    height: 20px;
-    padding: 20px;
+    
+    width: 100%;
+    padding: 10px;
     border-style: none;
     border-radius: 5px;
     outline: none;
@@ -108,13 +116,13 @@ i {
 
 .main-find__suggest {
     padding-right: 50px;
-    width: 1000px;
+    width: auto;
 }
 
 .main-find__suggest > a {
     font-size: 0.7rem;
     margin-right: 10px;
-    width: 1000px;
+    width: 100%;
 }
 
 .main-categories{
