@@ -132,3 +132,146 @@ i {
 .main-categories > i{
     font-size: 20px;
 }
+
+
+
+/* form login */
+
+.main-container-login{
+    width: 100%;
+    height: auto;
+    display: flex;
+}
+
+.login-form{
+    width: 50%;
+    background-color: #fff;
+    padding: 95px 90px 256px 155px;
+}
+
+h1 {
+    font-weight: 800;
+}
+
+.login-form > p,
+.form-contiwith {
+    color: rgb(129, 129, 129);
+}
+
+.login-background  {
+    width: 50%;
+}
+
+.login-background > img{
+    height: 900px;
+}
+
+.form-social__icon{
+    width: 70px;
+    height: 65px;
+    border: 1px solid #807c7c;
+    border-radius: 10%;
+}
+
+.form-social{
+   border-radius: 50%;
+   text-align: center;
+   
+}
+.form-social__icon{
+    margin: 0 5px;
+    cursor: pointer;
+}
+
+.login-form-input{
+    display: block;
+}
+
+.form-input__email,
+h1,
+.login-form-p,
+.login-form-condition
+{
+    margin-bottom: 20px;
+}
+
+.form-input__password,
+.btn-login,
+.form-authentication,
+.form-simple-split{
+    margin-bottom: 30px;
+}
+
+.form-input__email,
+.form-input__password {
+    padding: 17px 15px;
+    border-radius: 8px;
+    outline: none;
+    border: 1px solid rgb(209, 209, 209) ;
+    width: 100%;
+}
+
+
+
+.login-form-condition{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.form-savelogin{
+    display: flex;
+    gap: 10px;
+}
+
+.form-savelogin > span {
+    color:  rgb(129, 129, 129);
+}
+
+
+.form-authentication > a,
+.form-forgetpwd > a ,
+.cell-check{
+      color: rgb(119, 84, 246);
+}
+
+.cell-check{
+    background-color: rgb(119, 84, 246);
+    height: 20px;
+    width: 20px;
+}
+
+.btn-login{
+    height: 50px;
+    width: auto;
+}
+
+.btn-login__btn{
+    height: 50px;
+    width: 100%;
+    background-color: rgb(119, 84, 246);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-login__btn:active{
+    background-color: #807c7c;
+}
+
+.form-contiwith{
+    text-align: center;
+    text-decoration:wavy;
+}
+
+.form-simple-split{ 
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+.form-simple-split > span{
+   text-decoration: line-through ;
+   color:  rgb(209, 209, 209)   ;
+}
+
