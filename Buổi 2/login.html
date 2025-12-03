@@ -3,9 +3,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Login - Web</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
-    <h1>Login Now!</h1>
+    <div class="main-container-login">
+        <!-- leftside-bg -->
+        <div class="login-background">
+            <img src="./img/funiture.jpg" alt="picture-funiture">
+        </div>
+        <!-- main-form-login -->
+        <div class="login-form">
+            <h1>Login</h1> 
+            <p class="login-form-p">Login your acount in a seconds</p>
+
+            <div class="login-form-input">
+                <input type="email" name="email" placeholder="Email Address" class="form-input__email">
+                <input type="password" name="password" placeholder="Password" class="form-input__password">
+            </div>
+            
+            <!-- Agreed -->
+            <div class="login-form-condition">
+                <div class="form-savelogin">
+                    <input type="checkbox" name="checkbox" class="cell-check">
+                    <span>keep me logged in</span>
+                </div>
+                <div class="form-forgetpwd">
+                    <a href="./forgetpwd">Forget password?</a>
+                </div>
+            </div>
+
+            <!-- btn-login -->
+            <div class="btn-login">
+                <button class="btn-login__btn">Log in</button>
+            </div>
+            
+
+            <!-- authentic -->
+            <p class="form-authentication">Don't have an account? <a href="./Signup">Sign up</a></p>
+
+            <!-- simple split -->
+             <div class="form-simple-split">
+                <span>-</span>
+
+                <p class="form-contiwith">
+                     Or continue with   
+                </p>
+
+                <span>-</span>
+             </div>
+
+            <!-- list-social -->
+            <div class="form-social">
+                <img src="./img/google-logo.png" alt="logo-google" class="form-social__icon">
+                <img src="./img/facebook-logo.png" alt="logo-facebook" class="form-social__icon">
+                <img src="./img/instagram-log.png" alt="logo-instagram" class="form-social__icon">
+                <img src="./img/twitter-logo.jpg" alt="logo-twitter" class="form-social__icon">
+            </div>
+        </div>
+    </div>
 </body>
 </html>
