@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lesson3-2</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        .mainform-container{
+            width: 465px;
+            height: 436px;
+            border: 2px solid #cac6c6;
+            border-radius: 8px;
+        }
+
+        .btn-leave{
+            position: fixed;
+            top: 10px;
+            left: 431px;
+
+            width: 24px;
+            height: 24px;
+            border-radius: 29px;
+            padding: 4px;
+
+            cursor: pointer;
+        }
+
+        .form-bg{
+            width: 385px;
+            height: 158px;
+            border-radius: 12px;
+            background-color: #E5E5E5;
+            margin: 30px;
+            
+        }
+
+        .container{
+            padding: 20px;
+        }
+
+        .form-text{
+            width: 385px;
+            height: 54px;
+            gap: 8px;
+            margin: 30px;
+            text-align: center;
+        }
+
+        h2{
+            width: 385px;
+            height: 22px;;
+            font-family: Inter;
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 22px;
+            text-align: center;
+            color: #54595E99;
+        }
+        h1{
+            width: 385px;
+            height: 24px;
+            color:#54595E ;
+            font-weight: 600;
+            font-size: 20px;
+            text-align: center;
+            line-height: 100%;
+        }
+
+        .form-click{
+            width: 385px;
+            height: 104px;
+            margin: 30px;
+            gap: 16px;
+            
+        }
+
+        .form-click > input {
+            width: 385px;
+            height: 44px;
+            border-radius: 8px;
+            border: 1px solid #E5E5E5;
+            padding: 14px 16px;
+            outline: none;
+            margin-bottom: 16px;
+        }
+
+        .form-click > button {
+            width: 385px;
+            height: 44px;
+            border-radius: 8px;
+            padding: 14px 20px;
+            background-color:#4F4F4F;
+            outline: none;
+            color: aliceblue;
+            cursor: pointer;
+        }
+
+       
+
+</style>
+</head>
+<body>
+    <div class="mainform-container">
+
+
+            <div class="form-bg"></div>
+            <div class="form-text">
+                <h1>Send feedback!</h1>
+                <h2>leave your feedback here.</h2>
+            </div>
+    
+            <div class="form-click">
+                <input type="text" name="type" id="text-1" placeholder="Type text...">
+                <button>Yeah, thanks!</button>
+            </div>
+      
+        
+       
+
+        <button class="btn-leave">X</button>
+    </div>
+</body>
+</html>

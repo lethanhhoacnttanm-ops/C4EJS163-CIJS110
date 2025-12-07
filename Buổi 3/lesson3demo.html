@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson3demo45deg</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .block-main-father{
+            width: 500px;
+            height: 500px;
+            background-color: blue;
+            position: relative;
+        }
+
+        .block-section-child{
+            width: 200px;
+            height: 200px;
+            background-color: red;
+            position: absolute;
+            top: 150px;
+            left: 150px;
+            transform: rotate(45deg);
+        }
+
+    </style>
+</head>
+<body>
+        <div class="block-main-father"></div>
+        <div class="block-section-child"></div>
+</body>
+</html>
