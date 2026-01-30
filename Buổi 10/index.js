@@ -265,6 +265,74 @@ const numbers = [2,5,5,3,2,8,6]
 console.log(`${findMax(numbers,2)}`
 )
 //Bài số 13 
+
+// Viết một hàm nhận vào một mảng các số nguyên và trả về số lần xuất hiện nhiều nhất của một số trong mảng đó. Trường hợp có các số có số lần lặp giống nhau thì sẽ in ra số lớn nhất
+// Ví dụ:
+// myFunction([1, 2, 3, 2, 1, 1, 4, 5, 10])
+// -> Output: 1
+
+const findMostFrequent = function (arr) {
+    let counts = {}; // Object lưu: { giá_trị: số_lần_xuất_hiện }
+    let maxCount = 0;
+    let result;
+
+    for (let num of arr) {
+        // Đếm số lần xuất hiện
+        counts[num] = (counts[num] || 0) + 1;
+
+        // Kiểm tra xem số hiện tại có lập kỷ lục về số lần xuất hiện không
+        if (counts[num] > maxCount) {
+            maxCount = counts[num];
+            result = num;
+        } 
+        // Nếu số lần xuất hiện bằng nhau, chọn số có giá trị lớn hơn
+        else if (counts[num] === maxCount) {
+            if (num > result) {
+                result = num;
+            }
+        }
+    }
+
+    return result;
+};
+
+console.log(findMostFrequent([1, 2, 3, 2, 1, 1, 4, 5, 10])); // Output: 1
+console.log(findMostFrequent([2, 2, 3, 3])); // Output: 3 (Vì 2 và 3 đều xuất hiện 2 lần, nhưng 3 > 2)
+
 //Bài số 14 
+// Tách các từ trong một chuỗi thành một mảng các chuỗi.
+// Ví dụ:
+// splitWords("This is a test")
+// -> Output: ["This", "is", "a", "test"]
+
+const splitWords = function (a){
+    return a.split(" ");
+}
+
+console.log(splitWords("this is a test"))
+
+
 //Bài số 15 
+
+// Tính tổng của tất cả các giá trị là số trong đối tượng
+// const data = { a: 1, b: 'hello', c: 3, d: 'world' };
+// -> Output: 4
+
+const sumOnlyNumber = function (a) {
+
+    let sum = 0;
+     
+    for(let num in a){
+        if(typeof a[num] === 'number'){
+            sum+= a[num];
+        }
+    }
+
+    return sum
+}
+
+const data = { a: 1, b: 'hello', c: 3, d: 'world' };
+
+console.log(sumOnlyNumber(data))
+
  
