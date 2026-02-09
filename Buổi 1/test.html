@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Fetch 2026</title>
+</head>
+
+<body>
+    <div style="padding: 20px; font-family: sans-serif;">
+        <h3>Thử nghiệm Fetch API (Đăng nhập)</h3>
+        <button id="btnTest">Nhấn để gửi yêu cầu POST</button>
+
+        <p id="result" style="margin-top: 15px; font-weight: bold;"></p>
+    </div>
+
+    <script>
+        document.getElementById('btnTest').addEventListener('click', async () => {
+            const display = document.getElementById('result');
+
+            // 1. Hiển thị trạng thái đang xử lý (UX tốt)
+            display.innerText = "⏳ Đang kết nối server...";
+            display.style.color = "blue";
+
+            const userAccount = {
+                email: "eve.holt@reqres.in",
+                password: "cityslicka"
+            };
+
+            try {
+                const response = await fetch('https://api.example.com/save-score', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ score: 100 })
+                });
+
+                // KIỂM TRA NẾU LÀ 204
+                if (response.status === 204) {
+                    display.innerText = "✅ Đã lưu thành công (Server không gửi lại dữ liệu).";
+                    display.style.color = "green";
+                    return; // Dừng lại ở đây, không gọi .json() nữa
+                }
+
+                // Nếu không phải 204, mới tiến hành đọc JSON
+                const data = await response.json();
+
+                if (response.ok) {
+                    display.innerText = "✅ Thành công: " + data.message;
+                }
+
+            } catch (error) {
+                console.error("Lỗi:", error);
+            }
+        });
+    </script>
+</body>
+
+</html>
