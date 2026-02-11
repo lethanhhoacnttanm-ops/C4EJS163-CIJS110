@@ -24,6 +24,7 @@ let addparameter = function (a, k){
 
     return newarray
 }
+addparameter.reduce()
 
 console.log(addparameter([1,2,3,4], 10))
 
