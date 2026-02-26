@@ -1,4 +1,4 @@
-import {arrayToString,multiplyByTwo,sumEvenIndex,sortAsc,seperateEvenOdd,factorial,greaterThan,filterOdd,countOccurrences,mergeArrays,containsChar,firstThree,formatDate,sumGreaterThan,sumOdd,printStr,isPrime,findMax,Currency,convertToUpperCase,sumStrlength,productInfo, greet, toSum, sum2, square, checkTypeNum, findFirstindex, splitValueofuser, listName} from "./index.js";
+import {stringPermutations,sortByMultipleKeys,getIndexMap,capitalizeWords,slidingWindowSum,repeatByIndex,countTruthy,zipArrays,getDeepValue,groupByLength,mapObject,omit,pick,invertObject,getUniqueObjectsByKey,removeFalsyValues,difference,chunkArray,rotateArray,getMiddleElements,arrayToString,multiplyByTwo,sumEvenIndex,sortAsc,seperateEvenOdd,factorial,greaterThan,filterOdd,countOccurrences,mergeArrays,containsChar,firstThree,formatDate,sumGreaterThan,sumOdd,printStr,isPrime,findMax,Currency,convertToUpperCase,sumStrlength,productInfo, greet, toSum, sum2, square, checkTypeNum, findFirstindex, splitValueofuser, listName} from "./index.js";
 
 
 //bai1 
@@ -99,4 +99,149 @@ console.log(multiplyByTwo([1,2,3,4]))
 
 console.log(arrayToString(["a", "b", "c"]))
 
+//bai31
 
+const newArr = [1,2,3,4,5]; 
+
+console.log(getMiddleElements(newArr))
+
+//bai 32
+const rotatearr = [1,2,3,4]
+const k = 2
+
+console.log(rotateArray(rotatearr, k))
+
+//bai 33
+
+const bestarr = [1,2,3,4,5];
+const size = 2
+console.log(chunkArray(bestarr,size))
+
+//bai 34
+
+const bestar1 = [1,2,3,4];
+
+const bestar2 = [2,4];
+
+console.log(difference(bestar1,bestar2))
+
+// bai 35
+
+const bsarr = [0, 1, false, 2, '', 3]
+
+console.log(removeFalsyValues(bsarr));
+
+// bai 36
+
+const arrname = [
+    { id: 1, name: 'A' },
+  { id: 2, name: 'B' },
+  { id: 1, name: 'C' }
+]
+
+const key = 'id';
+
+console.log(getUniqueObjectsByKey(arrname,key))
+
+
+//bai 37
+
+const newobj = { a: 1, b: 2}
+
+console.log(invertObject(newobj))
+
+//bai 38
+
+const obj1 = {a: 1, b: 2, c: 3}
+
+const keys = ['a', 'c']
+
+console.log(pick(obj1, keys))
+
+
+//bai 39
+
+const obj2 = { a: 1, b: 2, c: 3 }
+
+const keys1 = ['b','c']
+
+console.log(omit(obj2, keys1))
+
+
+//bai 40 
+
+const objneww = { math: 12, english: 20}
+
+const callback = (val) => val * 2;
+
+console.log(mapObject(objneww, callback))
+
+
+//bai 41 
+
+const arr123 = ['hi', 'hello', 'hey'];
+
+console.log(groupByLength(arr123));
+
+// bai 42 
+
+const objnewnew = { a: { b: { c: 10}}}
+
+const path = 'a.b.c'
+
+console.log(getDeepValue(objnewnew, path))
+
+
+// bai 43
+const symbols = ['a', 'b', 'c'];
+const numbers = [1, 2, 3];
+console.log(zipArrays(symbols, numbers));
+
+// bai 44 
+
+const arrerror = [0, 1, true, false, 'hi']
+
+console.log(countTruthy(arrerror))
+
+
+//bai 45
+
+const newar = ['a', 'b', 'c'];
+
+console.log(repeatByIndex(newar))
+
+//bai 46
+
+const arra = [1,3,2,5,1]
+
+const size1 = 3;
+
+console.log(slidingWindowSum(arra, size1))
+
+// bai 47
+
+const str = "hello world from js";
+
+console.log(capitalizeWords(str))
+
+//bai 49
+
+const arrstr = ['a', 'b', 'c',8 , '2'  , 'd']
+
+console.log(getIndexMap(arrstr))
+
+//bai 50 
+
+const arrnw = [
+  { name: 'Bob', age: 20 },
+  { name: 'Alice', age: 20 },
+  { name: 'David', age: 18 }
+]
+
+console.log(sortByMultipleKeys(arrnw))
+
+//bai 51
+
+const str1 = "abcd";
+
+console.log(stringPermutations(str1))
