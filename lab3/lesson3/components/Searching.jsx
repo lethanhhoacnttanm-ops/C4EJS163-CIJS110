@@ -1,20 +1,21 @@
-import React  from "react";
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import React,{ useState} from 'react';
 import { faMagnifyingGlass } from '@fortawesome/free-solid-svg-icons';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import Todolist from './TodoList';
 
 const Searching = () => {
     return (
-        <div className="adding-bar">
-            <div className="search-active">
-                <span><FontAwesomeIcon icon={faMagnifyingGlass} /></span>
-                <input type="search" id="search-1" placeholder="Search items"/>
-            </div>
+        <div className='navbar-header-search'>
+              <div className='searching-items'>
+                   <span><FontAwesomeIcon icon={faMagnifyingGlass} /></span>
+                   <input type="search" placeholder='Search items' id='search-item' />
+              </div>
 
-            <div className="new-items">
-                <button>New item</button>
-            </div>
+              <div className='addnew-items'>
+                <button id='btn-addnew'>New item</button>
+              </div>
         </div>
     )
 }
 
-export default Searching
+export default Searching;
