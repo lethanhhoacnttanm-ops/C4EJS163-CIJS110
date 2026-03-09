@@ -1,200 +1,61 @@
-@import "tailwindcss";
-
-
-
-.all-cover{
-   height: 100vh;
-
-   margin: 40px 20px;
-
-   font-family: 'Times New Roman', Times, serif;
+.app-container {
+  padding: 20px;
+  background-color: #f4f5f7;
+  min-height: 100vh;
 }
 
-.navbar-header-search{
+.header {
   display: flex;
   justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.kanban-board {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  align-items: start;
+}
+
+.column {
+  background-color: #ebecf0;
+  border-radius: 8px;
+  padding: 10px;
+  min-height: 500px;
+}
+
+.column-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 10px;
+}
+
+.task-card {
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+.task-card h4 { margin: 0 0 8px 0; }
+.desc { font-size: 12px; color: #666; }
+
+.task-footer {
+  margin-top: 15px;
+  display: flex;
   align-items: center;
-
- 
-  .searching-items{
-      border: 2px solid #999;
-      border-radius: 4px ;
-
-      padding: 10px 20px;
-
-
-      transition: border;
-    span{
-      color: #999;
-      margin-right: 10px;
-    }
-    
-    input{
-      outline: none;
-      border: none;
-    }
-  }
-  .addnew-items{
-    button{
-      background-color: blue;
-      color: #fff;
-
-      outline:  none;
-
-      border-radius: 8px;
-
-      border: none;
-
-      cursor: pointer;
-
-      padding: 10px 20px;
-    }
-
-    button:active{
-      background-color: black;
-    }
-  }
-  
+  font-size: 12px;
+  color: #888;
 }
 
-/* todolist */
+.deadline { margin-left: auto; }
 
-.div-todolist{
-   display: grid;
-
-   grid-template-columns: repeat(4,1fr);
-
-   gap: 20px;
-
-   margin: 20px 0px;
-
-   .todo,.inprogress,.inreview,.done{
-      background-color: rgb(226, 233, 238);
-
-      padding: 30px 20px;
-
-      border-radius: 10px;
-   }
-
-   .header-info{
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-
-
-
-      .div-1{
-         display: flex;
-         justify-content: center;
-         align-items: center;
-
-         gap: 10px;
-
-         p{
-           font-weight: bold;
-         }
-
-         span{
-           background-color: #d3d1d1;
-           padding: 5px 10px;
-           border-radius: 50%;
-           text-align: center;
-
-           font-weight: bold;
-
-          
-         }
-      }
-
-      .div-2{
-
-        display: flex;
-        gap: 5px;
-        span{
-          background-color: #d3d1d1;
-           padding: 10px;
-           border-radius: 50%;
-           text-align: center;
-
-           font-size: small;
-
-
-        }
-      }
-   }
+.form-row {
+  display: flex;
+  gap: 15px;
 }
 
-
-/* infomation */
-
-.form-info{
-  padding: 20px 10px;
-
-  background-color: #fff;
-
-  margin: 10px 0px;
-
-  border-radius: 10px;
-
-  
-
-  .title-name{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-    p{
-       font-weight: bold;
-
-    }
-  }
-
-  .content{
-
-  
-    p{
-      margin: 10px 0px;
-    }
-  }
-
-  .authors{
-      padding: 10px 5px;
-    span{
-          background-color: blue;
-          color: #fff;
-          padding: 5px 10px;
-
-          border-radius: 8px;
-
-          margin: 10px 0px;
-    }
-  }
-
-
-  .flag{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border-top: 1px solid #9a9898a5;
-    padding: 20px 0px;
-      gap: 10px;
-
-      margin: 10px 0px ;
-
-    .flag-attach, .flag-time{
-      display: flex;
-      justify-content: center;
-      align-items: center;
-
-      gap : 5px;
-      transition: opacity 0.3s ease;
-    }
-
-    .flag-attach.is-empty{
-      opacity: 0.8;
-      color: #ccc;
-    }
-
-    
-  }
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
 }
